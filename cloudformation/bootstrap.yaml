@@ -1,7 +1,7 @@
-# Create the CI/CD setup once per environment in the CloudFormation Console.
-# Choose us-east-1. Enter dev or prod, the GitHub repository, and its connection ARN.
-# This stack creates the pipeline and the permissions it needs to deploy the project.
-# After a Git push, that pipeline deploys foundation.yaml and platform.yaml.
+# One CI/CD stack per environment.
+# In us-east-1, provide environment, repo and connection ARN.
+# Creates pipeline and deployment permissions.
+# Git pushes deploy foundation.yaml and platform.yaml.
 #
 # Reading this file: Parameters are inputs; Resources are things AWS creates;
 # Outputs are values shown on the completed stack. Resource names such as
