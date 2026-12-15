@@ -55,7 +55,7 @@ Parameters:
   # Optional mailbox from config/dev.yaml or config/prod.yaml; blank skips email.
   AlertEmail:
     Type: String
-    Default: 'shashankgdstest@gmail.com'
+    Default: 'dongaresahil752@gmail.com'
 
 # Decide whether an optional part of this stack should be included.
 Conditions:

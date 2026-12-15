@@ -208,6 +208,10 @@ Resources:
                   - !Sub 'arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:workflow/meesho-${Environment}-*'
                   - !Sub 'arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:trigger/meesho-${Environment}-*'
                   - !Sub 'arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:crawler/meesho-${Environment}-*'
+              # CreateWorkflow requires Resource: '*'.
+              - Effect: Allow
+                Action: 'glue:CreateWorkflow'
+                Resource: '*'
               # CloudFormation creates/updates the intake queue and dead-letter queue.
               - Effect: Allow
                 Action: 'sqs:*'
